@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.7
+
+- Allow descriptive text before and after `GIVEN`, `WHEN`, and `THEN` in test
+  phase comments.
+- Allow a phase comment to appear more than once while still rejecting empty
+  or out-of-order phases.
+
 ## 0.1.6
 
 - Add `application_module_hides_collaborators` to reject public instance fields

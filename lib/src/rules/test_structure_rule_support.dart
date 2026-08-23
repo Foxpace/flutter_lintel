@@ -71,7 +71,7 @@ String _source(AstNode node, RuleContext context) {
 
 bool _hasMeaningfulOrderedPhaseComments(String source) {
   final matches = RegExp(
-    r'//\s*(GIVEN|WHEN|THEN)\b',
+    r'//[^\r\n]*?\b(GIVEN|WHEN|THEN)\b',
   ).allMatches(source).toList();
   if (matches.isEmpty) {
     return false;
@@ -81,7 +81,7 @@ bool _hasMeaningfulOrderedPhaseComments(String source) {
   var previous = -1;
   for (var index = 0; index < matches.length; index++) {
     final current = order[matches[index].group(1)]!;
-    if (current <= previous) {
+    if (current < previous) {
       return false;
     }
     previous = current;

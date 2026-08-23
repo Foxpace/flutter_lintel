@@ -6,7 +6,7 @@ root `analysis_options.yaml`:
 ```yaml
 plugins:
   lintel:
-    version: ^0.1.0
+    version: ^0.1.7
     diagnostics:
       cubit_state_ownership: true
       dependency_direction: true

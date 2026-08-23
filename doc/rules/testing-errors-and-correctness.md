@@ -320,6 +320,9 @@ What it catches: nonempty `test`, `testWidgets`, and reflective `test_*` bodies
 without meaningful, ordered `// GIVEN`, `// WHEN`, or `// THEN` phase comments.
 Only phases that contain code should be marked; for example, omit `// WHEN`
 when a test performs setup followed directly by an assertion.
+The phase word may have descriptive text before or after it. A phase may also
+appear more than once, provided the comments remain ordered and every comment
+labels code.
 
 Bad:
 

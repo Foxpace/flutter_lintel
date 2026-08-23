@@ -16,7 +16,7 @@ class TestBodyUsesGivenWhenThenComments extends GuardRule {
   static final LintCode code = warningCode(
     'test_body_uses_given_when_then_comments',
     'A nonempty test must mark each meaningful phase in order.',
-    'Use ordered // GIVEN, // WHEN, or // THEN comments only for phases that contain code.',
+    'Use ordered line comments containing GIVEN, WHEN, or THEN only for phases that contain code.',
   );
 
   TestBodyUsesGivenWhenThenComments()
