@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8
+
+- chore: refresh the README, pin the Dart SDK in CI, and verify release tags
+  and changelog entries before publishing.
+
 ## 0.1.7
 
 - Allow descriptive text before and after `GIVEN`, `WHEN`, and `THEN` in test
