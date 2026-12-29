@@ -1,11 +1,22 @@
-# Lintel
+<p align="center">
+  <img src="docs/images/readme/icon.svg" width="132" alt="Lintel icon">
+</p>
 
-**Architecture rules that fail where developers can fix them: in the editor.**
+<h1 align="center">Lintel</h1>
 
-`lintel` is an analyzer plugin for Flutter projects that turns
-architecture decisions into diagnostics. It guards feature boundaries,
-dependency direction, Bloc and Cubit usage, immutable state, maintainability,
-correctness, and testing conventions.
+<p align="center">
+  Check Flutter architecture rules in the editor with a Dart analyzer plugin.
+</p>
+
+<p align="center">
+  <img alt="Dart 3.12.2+" src="https://img.shields.io/badge/Dart-3.12.2%2B-0175C2?logo=dart&amp;logoColor=white">
+  <img alt="Flutter Analyzer plugin" src="https://img.shields.io/badge/Flutter-Analyzer%20plugin-02569B?logo=flutter&amp;logoColor=white">
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-228363"></a>
+</p>
+
+## The idea
+
+A book tile needs to tell the app when someone taps it. Should it know about `LibraryCubit`, or should it just call `onOpen`? Lintel lets you encode that choice as an analyzer rule so the next widget gets the same feedback in the editor.
 
 > [!IMPORTANT]
 > This package is intentionally opinionated. It does not try to accommodate
@@ -17,16 +28,7 @@ If those constraints match the codebase you want, the package makes them
 automatic. If they do not, enable only the diagnostics that support your
 architecture.
 
-## Why it exists
-
-Architecture usually begins as a diagram and slowly becomes a suggestion.
-Code review then has to catch misplaced repositories, UI-owned business logic,
-state holders depending on each other, mutable globals, oversized files, and
-tests that describe implementation instead of behavior.
-
-Standard Dart and Flutter lints are excellent at language and framework
-correctness, but they do not know the boundaries of your application.
-`lintel` fills that gap with diagnostics for decisions such as:
+The rules cover these conventions.
 
 - widgets render state and dispatch intents;
 - Bloc and Cubit classes own state without depending on other state holders;
