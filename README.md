@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/readme/icon.svg" width="132" alt="Lintel icon">
+  <img src="doc/images/readme/icon.svg" width="132" alt="Lintel icon">
 </p>
 
 <h1 align="center">Lintel</h1>
